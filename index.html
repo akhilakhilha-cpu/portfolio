@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <title>Akhil | Interactive 3D Portfolio</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+    <!-- 3D background canvas -->
+    <canvas id="bg-canvas"></canvas>
+
+    <!-- Main page content -->
+    <div class="page">
+        <header class="navbar">
+            <div class="nav-left">
+                <div class="brand">Akhil<span>.</span></div>
+            </div>
+            <nav class="nav-links">
+                <a href="#home">Home</a>
+                <a href="#skills">Skills</a>
+                <a href="#about">About</a>
+                <a href="#contact">Contact</a>
+            </nav>
+        </header>
+
+        <main>
+            <!-- HERO -->
+            <section id="home" class="hero section fade-in">
+                <div class="hero-content">
+                    <p class="eyebrow">B.Tech Student · CSE</p>
+                    <h1>Hi, I'm <span>Akhil</span></h1>
+                    <p class="subtitle">
+                        21-year-old B.Tech student at
+                        <strong>Adichunchanagiri Institute of Technology, Chikkamagaluru</strong>.
+                        I love building clean and responsive web interfaces and exploring new technologies.
+                    </p>
+                    <div class="hero-buttons">
+                        <a href="#skills" class="btn primary">View Skills</a>
+                        <a href="#contact" class="btn ghost">Contact Me</a>
+                    </div>
+
+                    <div class="hero-stats">
+                        <div class="stat-card">
+                            <span class="stat-label">Age</span>
+                            <span class="stat-value">21</span>
+                        </div>
+                        <div class="stat-card">
+                            <span class="stat-label">Degree</span>
+                            <span class="stat-value">B.E</span>
+                        </div>
+                        <div class="stat-card">
+                            <span class="stat-label">Location</span>
+                            <span class="stat-value">Chikkamagaluru, India</span>
+                        </div>
+                    </div>
+                </div>
+
+                
+<div class="hero-image tilt-on-hover">
+    <img src="assets/profile.jpg" alt="Akhil Profile Photo"/>
+</div>
+
+
+<div class="hero-card glass tilt-on-hover">
+                    <p class="hero-tag">Quick Info</p>
+                    <ul>
+                        <li><span>DOB:</span> 14 / 09 / 2004</li>
+                        <li><span>College:</span> AIT, Chikkamagaluru</li>
+                        <li><span>Branch:</span> CSE (or your branch)</li>
+                    </ul>
+                    <p class="hero-mini">
+                        Scroll down to see my skills, projects, and how to reach me.
+                    </p>
+                </div>
+            </section>
+
+            <!-- SKILLS BLOCK WITH LOGOS -->
+            <section id="skills" class="section skills fade-in">
+                <h2>Skills</h2>
+                <p class="section-subtitle">
+                    A snapshot of the technologies and tools I work with.
+                </p>
+
+                <div class="skills-tags">
+                    <span class="chip">Web Development</span>
+                    <span class="chip">Problem Solving</span>
+                    <span class="chip">Team Work</span>
+                    <span class="chip">DSA (Learning)</span>
+                </div>
+
+                <h3 class="skills-subheading">Tech Stack Logos</h3>
+                <p class="section-extra">
+                    These are placed in a <strong>separate block</strong> so you can easily
+                    add or remove skills just by updating the logo files.
+                </p>
+
+                <div class="skills-logos-grid">
+                    <div class="logo-card tilt-on-hover">
+                        <img src="assets/logos/html5.svg" alt="HTML5 logo" />
+                        <span>HTML5</span>
+                    </div>
+                    <div class="logo-card tilt-on-hover">
+                        <img src="assets/logos/css3.svg" alt="CSS3 logo" />
+                        <span>CSS3</span>
+                    </div>
+                    <div class="logo-card tilt-on-hover">
+                        <img src="assets/logos/javascript.svg" alt="JavaScript logo" />
+                        <span>JavaScript</span>
+                    </div>
+                    <div class="logo-card tilt-on-hover">
+                        <img src="assets/logos/python.svg" alt="Python logo" />
+                        <span>Python</span>
+                    </div>
+                    <div class="logo-card tilt-on-hover">
+                        <img src="assets/logos/c.svg" alt="C Programming logo" />
+                        <span>C</span>
+                    </div>
+                    <div class="logo-card tilt-on-hover">
+                        <img src="assets/logos/git.svg" alt="Git logo" />
+                        <span>Git</span>
+                    </div>
+                </div>
+            </section>
+
+            <!-- ABOUT -->
+            <section id="about" class="section about fade-in">
+                <h2>About Me</h2>
+                <p>
+                    I'm a B.Tech student passionate about learning computer science concepts,
+                    building projects, and improving my problem solving skills. In my free
+                    time, I explore new technologies, watch tech content, or build small
+                    experiments with code.
+                </p>
+                <p>
+                    This portfolio itself is a small demo of interactive design with a 3D
+                    background, smooth animations, and a clean layout.
+                </p>
+            </section>
+
+            <!-- CONTACT -->
+            <section id="contact" class="section contact fade-in">
+                <h2>Contact</h2>
+                <p class="section-subtitle">
+                    You can connect with me using the details below. (Replace with your own info)
+                </p>
+
+                <div class="contact-grid">
+                    <div class="contact-card glass">
+                        <h3>Email</h3>
+                        <p>akhilakhilha@gmail.com</p>
+                    </div>
+                    <div class="contact-card glass">
+                        <h3>Phone</h3>
+                        <p>+91 9535681394</p>
+                    </div>
+                    <div class="contact-card glass">
+                        <h3>Location</h3>
+                        <p>Chikkamagaluru, Karnataka, India</p>
+                    </div>
+                </div>
+            </section>
+        </main>
+
+        <footer class="footer">
+            <p>© 2025 Akhil · Built with HTML, CSS, JavaScript & Three.js</p>
+        </footer>
+    </div>
+
+    <!-- Scripts -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
